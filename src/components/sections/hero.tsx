@@ -147,7 +147,7 @@ export function HeroSection() {
 
                     <div
                       className="flex flex-wrap gap-2"
-                      aria-label="Galeri foto hasil kerja HappyClean"
+                      aria-label="Galeri layanan HappyClean"
                     >
                       {heroGalleryImages.map((image, index) => (
                         <button
@@ -174,7 +174,7 @@ export function HeroSection() {
                     </div>
 
                     <p className="text-sm text-slate-600">
-                      Foto real proses pengerjaan dari tim HappyClean.
+                      Jelajahi layanan deep cleaning untuk rumah dan kantor.
                     </p>
                   </div>
                 </div>

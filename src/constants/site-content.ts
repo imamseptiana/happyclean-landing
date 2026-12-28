@@ -160,28 +160,32 @@ export const serviceItems: ServiceItem[] = [
 
 export const heroGalleryImages: HeroGalleryImage[] = [
   {
-    src: "/images/1.jpg",
-    alt: "HappyClean gallery 1",
+    src: "/images/cleaning%20office.png",
+    alt: "Pembersihan meja dan area kantor oleh teknisi HappyClean",
   },
   {
-    src: "/images/2.jpg",
-    alt: "HappyClean gallery 2",
+    src: "/images/deep%20clean%20gorden.png",
+    alt: "Pembersihan gorden menggunakan alat ekstraksi",
   },
   {
-    src: "/images/3.jpeg",
-    alt: "HappyClean gallery 3",
+    src: "/images/deep%20clean%20karpet%20kantor.png",
+    alt: "Pembersihan karpet kantor menggunakan vacuum ekstraksi",
   },
   {
-    src: "/images/4.jpeg",
-    alt: "HappyClean gallery 4",
+    src: "/images/deep%20clean%20karpet.png",
+    alt: "Pembersihan karpet rumah menggunakan vacuum ekstraksi",
   },
   {
-    src: "/images/5.jpeg",
-    alt: "HappyClean gallery 5",
+    src: "/images/deep%20clean%20kursi%20kantor.png",
+    alt: "Pembersihan kursi kantor menggunakan vacuum ekstraksi",
   },
   {
-    src: "/images/6.PNG",
-    alt: "HappyClean gallery 6",
+    src: "/images/deep%20clean%20matras.png",
+    alt: "Pembersihan matras menggunakan vacuum ekstraksi",
+  },
+  {
+    src: "/images/deep%20clean%20sofa%20kantor.png",
+    alt: "Pembersihan sofa menggunakan vacuum ekstraksi",
   },
 ];
 
