@@ -53,6 +53,8 @@ export type ServiceItem = {
   title: string;
   description: string;
   iconKey: IconKey;
+  imageSrc: string;
+  imageAlt: string;
 };
 
 export type BeforeAfterSlide = {
@@ -113,48 +115,64 @@ export const serviceItems: ServiceItem[] = [
     description:
       "Membersihkan sofa sampai ke serat dengan teknik profesional dan bahan aman.",
     iconKey: "sofa",
+    imageSrc: "/images/deep%20clean%20sofa%20kantor.png",
+    imageAlt: "Sofa dibersihkan menggunakan alat ekstraksi",
   },
   {
     title: "Cuci Kasur",
     description:
       "Perawatan mendalam untuk kasur agar bebas debu, jamur, dan tungau.",
     iconKey: "bed",
+    imageSrc: "/images/deep%20clean%20matras.png",
+    imageAlt: "Matras dibersihkan menggunakan alat ekstraksi",
   },
   {
     title: "Daily Cleaning",
     description:
       "Layanan kebersihan harian untuk rumah, kantor, dan apartemen agar tetap rapi, sehat, dan siap pakai.",
     iconKey: "sparkles",
+    imageSrc: "/images/cleaning%20office.png",
+    imageAlt: "Area kantor sedang dibersihkan",
   },
   {
     title: "Cuci Bantal",
     description:
       "Bantal kembali segar dan harum tanpa meninggalkan residu kimia berbahaya.",
     iconKey: "feather",
+    imageSrc: "/images/clean-pillow.jpg",
+    imageAlt: "Bantal putih di atas tempat tidur",
   },
   {
     title: "Cuci Jok Mobil",
     description:
       "Pembersihan jok mobil yang rapi untuk pengalaman berkendara lebih nyaman.",
     iconKey: "car",
+    imageSrc: "/images/clean-car-seat.jpg",
+    imageAlt: "Jok kulit pada interior mobil",
   },
   {
     title: "Cuci Karpet",
     description:
       "Karpet bersih dari noda, debu, dan alergen untuk interior rumah yang lebih sehat.",
     iconKey: "layers",
+    imageSrc: "/images/deep%20clean%20karpet.png",
+    imageAlt: "Karpet dibersihkan menggunakan alat ekstraksi",
   },
   {
     title: "Cuci Gorden",
     description:
       "Gorden yang kembali lembut, wangi, dan bebas debu untuk tampilan rumah yang segar.",
     iconKey: "frame",
+    imageSrc: "/images/deep%20clean%20gorden.png",
+    imageAlt: "Gorden dibersihkan menggunakan alat ekstraksi",
   },
   {
     title: "Cuci Baby Care",
     description:
       "Perawatan aman untuk perlengkapan bayi yang menjaga kelembutan serta kebersihan.",
     iconKey: "baby",
+    imageSrc: "/images/baby-bassinet.jpg",
+    imageAlt: "Keranjang bayi dengan kanopi dan mainan gantung",
   },
 ];
 

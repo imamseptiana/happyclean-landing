@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 import { iconMap, serviceItems } from "@/constants";
 import { trackWhatsAppClick } from "@/lib/analytics";
@@ -46,6 +47,15 @@ export function ServiceSection() {
                     : "border-blue-600 bg-[#a9c9f7] shadow-blue-500/25"
                 }`}
               >
+                <div className="relative mb-5 aspect-[4/3] overflow-hidden rounded-[1.5rem] border border-white/40 bg-white/50">
+                  <Image
+                    src={service.imageSrc}
+                    alt={service.imageAlt}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
+                    className="object-cover transition duration-500 group-hover:scale-105"
+                  />
+                </div>
                 <div className="flex items-center justify-between gap-3">
                   <div className="inline-flex h-14 w-14 items-center justify-center rounded-3xl bg-sky-500 text-white shadow-lg shadow-sky-200 transition group-hover:bg-sky-600">
                     <Icon className="h-6 w-6" />
