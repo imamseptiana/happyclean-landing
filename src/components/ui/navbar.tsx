@@ -1,15 +1,31 @@
 "use client";
 
-import { Menu, MessageCircle, X } from "lucide-react";
+import { Menu, MessageCircle, Moon, Sun, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { navItems } from "@/constants";
 import { trackCtaClick, trackWhatsAppClick } from "@/lib/analytics";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
+  const [theme, setTheme] = useState<"light" | "dark" | null>(null);
+
+  useEffect(() => {
+    setTheme(
+      document.documentElement.classList.contains("dark") ? "dark" : "light",
+    );
+  }, []);
+
+  const toggleTheme = () => {
+    const nextTheme = document.documentElement.classList.contains("dark")
+      ? "light"
+      : "dark";
+    document.documentElement.classList.toggle("dark", nextTheme === "dark");
+    window.localStorage.setItem("happyclean-theme", nextTheme);
+    setTheme(nextTheme);
+  };
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/90 backdrop-blur-xl shadow-sm shadow-slate-900/5">
@@ -37,7 +53,7 @@ export function Navbar() {
 
         <nav
           aria-label="Navigasi utama"
-          className="hidden items-center gap-4 md:flex lg:gap-10"
+          className="hidden items-center gap-3 lg:flex lg:gap-8"
         >
           {navItems.map((item) => (
             <Link
@@ -54,7 +70,26 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 md:flex">
+        <button
+          type="button"
+          onClick={toggleTheme}
+          aria-label={
+            theme === "dark"
+              ? "Aktifkan mode terang"
+              : "Aktifkan mode gelap"
+          }
+          aria-pressed={theme === "dark"}
+          title={theme === "dark" ? "Mode terang" : "Mode gelap"}
+          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 transition hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2"
+        >
+          {theme === "dark" ? (
+            <Sun className="h-5 w-5" aria-hidden="true" />
+          ) : (
+            <Moon className="h-5 w-5" aria-hidden="true" />
+          )}
+        </button>
+
+        <div className="hidden items-center gap-3 lg:flex">
           <a
             href="https://wa.me/6285169569089?text=Halo%20HappyClean%20saya%20ingin%20tahu%20lebih%20lanjut"
             target="_blank"
@@ -70,7 +105,7 @@ export function Navbar() {
 
         <button
           type="button"
-          className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-900 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2 md:hidden"
+          className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-900 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2 lg:hidden"
           onClick={() => setOpen(!open)}
           aria-label={open ? "Tutup menu" : "Buka menu"}
           aria-expanded={open}

@@ -91,7 +91,16 @@ export default function RootLayout({
     <html
       lang="id"
       className={`${inter.variable} ${poppins.variable} h-full bg-background text-foreground antialiased`}
+      suppressHydrationWarning
     >
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              'if (localStorage.getItem("happyclean-theme") === "dark") document.documentElement.classList.add("dark");',
+          }}
+        />
+      </head>
       <body className="min-h-full bg-background text-foreground">
         <a
           href="#main-content"
