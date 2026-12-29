@@ -37,7 +37,7 @@ export function Navbar() {
 
         <nav
           aria-label="Navigasi utama"
-          className="hidden items-center gap-10 md:flex"
+          className="hidden items-center gap-4 md:flex lg:gap-10"
         >
           {navItems.map((item) => (
             <Link

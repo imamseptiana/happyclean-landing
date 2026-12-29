@@ -5,6 +5,7 @@ import { Instagram, MapPin, MessageCircle, Youtube } from "lucide-react";
 import {
   BeforeAfterSection,
   BusinessSection,
+  AboutSection,
   ContactSection,
   FaqSection,
   FinalCtaSection,
@@ -133,6 +134,7 @@ export default function Home() {
       <FaqSection />
       <FinalCtaSection />
       <ContactSection />
+      <AboutSection />
 
       <footer className="border-t border-slate-200 bg-white">
         <div className="container mx-auto flex flex-col gap-6 px-6 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-8">

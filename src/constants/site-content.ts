@@ -105,6 +105,7 @@ export type HeroGalleryImage = {
 export const navItems: NavItem[] = [
   { label: "Home", href: "#home" },
   { label: "Bisnis", href: "#solusi-bisnis" },
+  { label: "Tentang Kami", href: "#tentang" },
   { label: "Layanan", href: "#layanan" },
   { label: "Testimoni", href: "#testimoni" },
   { label: "FAQ", href: "#faq" },
@@ -347,7 +348,7 @@ export const reasonItems: ReasonItem[] = [
   {
     title: "Bergaransi",
     description:
-      "Hubungi tim untuk mengetahui ketentuan garansi sesuai jenis layanan.",
+      "Garansi diberikan untuk setiap layanan sebagai wujud komitmen HappyClean.",
     iconKey: "award",
   },
   {
