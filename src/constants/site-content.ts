@@ -310,10 +310,10 @@ export const trustItems: TrustItem[] = [
 
 export const reasonItems: ReasonItem[] = [
   {
-    title: "Pembersihan Kasur",
+    title: "Teknisi Profesional dan Terlatih",
     description:
-      "Layanan deep cleaning tersedia untuk kasur; detail pengerjaan dapat dikonsultasikan.",
-    iconKey: "bug",
+      "Tim terlatih menangani layanan sesuai jenis properti dan kebutuhan pengerjaan.",
+    iconKey: "users",
   },
   {
     title: "Deep Cleaning",
@@ -322,10 +322,10 @@ export const reasonItems: ReasonItem[] = [
     iconKey: "droplet",
   },
   {
-    title: "Perhatian pada Area Keluarga",
+    title: "Harga Terjangkau, Bisa Negosiasi",
     description:
-      "Produk dan metode pembersihan disesuaikan dengan permukaan serta area penggunaan.",
-    iconKey: "shield",
+      "Diskusikan harga sesuai cakupan pekerjaan dan kebutuhan layanan.",
+    iconKey: "tag",
   },
   {
     title: "Home Service",
@@ -336,13 +336,13 @@ export const reasonItems: ReasonItem[] = [
     title: "Konsultasi Kebutuhan",
     description:
       "Diskusikan jenis properti, cakupan pengerjaan, dan layanan yang dibutuhkan.",
-    iconKey: "users",
+    iconKey: "map",
   },
   {
-    title: "Penawaran Sesuai Kebutuhan",
+    title: "Layanan Sekali atau Rutin",
     description:
-      "Diskusikan cakupan layanan untuk mendapatkan estimasi melalui WhatsApp.",
-    iconKey: "tag",
+      "Pilih pengerjaan satu kali atau berkala sesuai kebutuhan properti.",
+    iconKey: "layers",
   },
   {
     title: "Bergaransi",
