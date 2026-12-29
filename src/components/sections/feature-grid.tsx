@@ -9,27 +9,27 @@ export function FeatureGrid() {
           Layanan kebersihan terbaik untuk soft furniture hunian dan ruang kerja Anda
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-slate-600 sm:text-lg">
-          Pilih jenis layanan pembersihan yang tersedia, mulai dari vakum tungau hingga
-          deep clean lengkap dengan standar profesional.
+          Pilih jenis layanan pembersihan yang tersedia, mulai dari perawatan
+          soft furniture hingga kebutuhan kebersihan area.
         </p>
       </div>
 
       <div className="grid gap-6 md:grid-cols-3">
         {[
           {
-            title: "Booking Instan",
+            title: "Booking via WhatsApp",
             description:
-              "Pemesanan layanan yang cepat dengan jadwal fleksibel untuk kebutuhan bersih Anda.",
+              "Sampaikan kebutuhan layanan dan diskusikan jadwal yang tersedia.",
           },
           {
-            title: "Profesional Terlatih",
+            title: "Peralatan & Chemical",
             description:
-              "Tim berpengalaman yang dilengkapi alat dan produk ramah lingkungan.",
+              "Pilihan peralatan dan chemical untuk berbagai kebutuhan pembersihan.",
           },
           {
-            title: "Jaminan Kepuasan",
+            title: "Dukungan Layanan",
             description:
-              "Layanan dengan standar kualitas tinggi dan dukungan pelanggan 24/7.",
+              "Tim layanan membantu kebutuhan pembersihan rumah dan properti usaha.",
           },
         ].map((item) => (
           <article

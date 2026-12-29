@@ -21,15 +21,14 @@ export function FinalCtaSection() {
           <div className="grid gap-10 lg:grid-cols-[1.3fr_0.9fr] lg:items-center">
             <div className="text-white">
               <p className="text-sm uppercase tracking-[0.35em] text-cyan-100/90">
-                Siap booking layanan?
+                Layanan rumah & bisnis
               </p>
               <h2 className="mt-4 text-3xl font-semibold sm:text-4xl">
-                Rumah, kantor, dan apartemen bersih dalam satu klik lewat
-                WhatsApp.
+                Perawatan kebersihan untuk rumah dan properti bisnis.
               </h2>
               <p className="mt-4 max-w-2xl text-slate-100/90 sm:text-lg">
-                Booking sekarang untuk jadwal cepat, tenaga profesional, dan
-                hasil rapi tanpa repot di area Jabodetabek.
+                Sampaikan jenis properti dan kebutuhan Anda untuk membahas
+                layanan satu kali atau rutin di area Jabodetabek.
               </p>
               <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
                 <a
@@ -53,13 +52,13 @@ export function FinalCtaSection() {
                   Booking Sekarang
                 </a>
                 <a
-                  href="#layanan"
+                  href="#solusi-bisnis"
                   onClick={() =>
-                    trackCtaClick("Lihat Layanan", "final_cta_secondary")
+                    trackCtaClick("Solusi Bisnis", "final_cta_secondary")
                   }
                   className="inline-flex items-center justify-center rounded-full border border-white/30 bg-white/10 px-6 py-3 text-base font-semibold text-white transition hover:border-white hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-sky-600"
                 >
-                  Lihat Layanan
+                  Solusi Bisnis
                 </a>
               </div>
 
@@ -92,9 +91,9 @@ export function FinalCtaSection() {
                     ✓
                   </div>
                   <div>
-                    <p className="font-semibold">Booking WhatsApp 24/7</p>
+                    <p className="font-semibold">Konsultasi via WhatsApp</p>
                     <p className="mt-1 text-sm text-slate-100/80">
-                      Chat langsung untuk jadwal dan detail layanan.
+                      Sampaikan jenis layanan, lokasi, dan waktu yang diinginkan.
                     </p>
                   </div>
                 </div>
@@ -103,9 +102,9 @@ export function FinalCtaSection() {
                     ✓
                   </div>
                   <div>
-                    <p className="font-semibold">Sticky CTA untuk mobile</p>
+                    <p className="font-semibold">Layanan sekali atau rutin</p>
                     <p className="mt-1 text-sm text-slate-100/80">
-                      Tombol booking selalu mudah dijangkau di layar kecil.
+                      Pola layanan dapat dibahas sesuai kebutuhan properti.
                     </p>
                   </div>
                 </div>
@@ -114,9 +113,9 @@ export function FinalCtaSection() {
                     ✓
                   </div>
                   <div>
-                    <p className="font-semibold">Fast response</p>
+                    <p className="font-semibold">Rumah dan properti usaha</p>
                     <p className="mt-1 text-sm text-slate-100/80">
-                      Customer service siap bantu kapan saja.
+                      Konsultasikan kebutuhan pembersihan interior Anda.
                     </p>
                   </div>
                 </div>

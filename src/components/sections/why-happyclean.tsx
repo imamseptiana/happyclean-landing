@@ -16,9 +16,9 @@ export function WhyHappyCleanSection() {
             Keunggulan Layanan Kami untuk Hunian & Ruang Kerja
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">
-            Solusi kebersihan premium untuk rumah, kantor, dan apartemen dengan
-            teknisi ahli, proses yang rapi, dan hasil yang aman untuk
-            penghuninya.
+            Layanan pembersihan untuk rumah, kantor, dan properti hospitality.
+            Jenis layanan, cakupan area, dan jadwal dapat dikonsultasikan sesuai
+            kebutuhan.
           </p>
         </div>
 

@@ -143,16 +143,16 @@ export function TestimonialsSection() {
 
         <div className="mt-8 grid gap-4 sm:grid-cols-3">
           <div className="rounded-3xl border border-slate-200 bg-slate-50/80 p-6 text-center text-slate-700 shadow-sm shadow-slate-900/5">
-            <p className="text-3xl font-semibold text-slate-950">5.0</p>
-            <p className="mt-2 text-sm">Rating rata-rata</p>
+            <p className="text-xl font-semibold text-slate-950">Ulasan Google Maps</p>
+            <p className="mt-2 text-sm">Baca pengalaman pelanggan langsung di Google Maps.</p>
           </div>
           <div className="rounded-3xl border border-slate-200 bg-slate-50/80 p-6 text-center text-slate-700 shadow-sm shadow-slate-900/5">
-            <p className="text-3xl font-semibold text-slate-950">150+</p>
-            <p className="mt-2 text-sm">Pelanggan puas</p>
+            <p className="text-xl font-semibold text-slate-950">Foto Before & After</p>
+            <p className="mt-2 text-sm">Lihat dokumentasi hasil pembersihan sofa, kasur, dan jok.</p>
           </div>
           <div className="rounded-3xl border border-slate-200 bg-slate-50/80 p-6 text-center text-slate-700 shadow-sm shadow-slate-900/5">
-            <p className="text-3xl font-semibold text-slate-950">100%</p>
-            <p className="mt-2 text-sm">Testimoni asli</p>
+            <p className="text-xl font-semibold text-slate-950">Rumah & Bisnis</p>
+            <p className="mt-2 text-sm">Konsultasikan kebutuhan hunian atau properti usaha.</p>
           </div>
         </div>
 

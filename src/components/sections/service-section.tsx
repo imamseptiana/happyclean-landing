@@ -19,9 +19,8 @@ export function ServiceSection() {
             Pilih layanan yang paling dekat dengan kebutuhan ruang Anda.
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-slate-600 sm:text-lg">
-            Dari rumah tinggal, apartemen, hingga kantor, kami hadir untuk
-            menjaga ruang Anda tetap segar, sehat, dan nyaman digunakan setiap
-            hari.
+            Pilihan layanan untuk rumah, apartemen, dan kantor. Cakupan
+            pengerjaan dapat didiskusikan sebelum booking.
           </p>
         </div>
 
@@ -62,7 +61,7 @@ export function ServiceSection() {
                   </div>
                   {isFeatured && (
                     <span className="rounded-full bg-brand-600 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-white">
-                      Favorit
+                      Layanan Utama
                     </span>
                   )}
                 </div>

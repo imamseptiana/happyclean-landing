@@ -104,6 +104,7 @@ export type HeroGalleryImage = {
 
 export const navItems: NavItem[] = [
   { label: "Home", href: "#home" },
+  { label: "Bisnis", href: "#solusi-bisnis" },
   { label: "Layanan", href: "#layanan" },
   { label: "Testimoni", href: "#testimoni" },
   { label: "FAQ", href: "#faq" },
@@ -113,7 +114,7 @@ export const serviceItems: ServiceItem[] = [
   {
     title: "Cuci Sofa",
     description:
-      "Membersihkan sofa sampai ke serat dengan teknik profesional dan bahan aman.",
+      "Pembersihan sofa dengan deep cleaning yang menyesuaikan jenis bahan dan kondisinya.",
     iconKey: "sofa",
     imageSrc: "/images/deep%20clean%20sofa%20kantor.png",
     imageAlt: "Sofa dibersihkan menggunakan alat ekstraksi",
@@ -121,7 +122,7 @@ export const serviceItems: ServiceItem[] = [
   {
     title: "Cuci Kasur",
     description:
-      "Perawatan mendalam untuk kasur agar bebas debu, jamur, dan tungau.",
+      "Pembersihan mendalam untuk membantu mengangkat debu dan kotoran dari kasur.",
     iconKey: "bed",
     imageSrc: "/images/deep%20clean%20matras.png",
     imageAlt: "Matras dibersihkan menggunakan alat ekstraksi",
@@ -129,7 +130,7 @@ export const serviceItems: ServiceItem[] = [
   {
     title: "Daily Cleaning",
     description:
-      "Layanan kebersihan harian untuk rumah, kantor, dan apartemen agar tetap rapi, sehat, dan siap pakai.",
+      "Layanan kebersihan untuk rumah, kantor, dan apartemen dengan cakupan yang dapat didiskusikan.",
     iconKey: "sparkles",
     imageSrc: "/images/cleaning%20office.png",
     imageAlt: "Area kantor sedang dibersihkan",
@@ -137,23 +138,23 @@ export const serviceItems: ServiceItem[] = [
   {
     title: "Cuci Bantal",
     description:
-      "Bantal kembali segar dan harum tanpa meninggalkan residu kimia berbahaya.",
+      "Pembersihan bantal yang disesuaikan dengan jenis bahan dan kondisinya.",
     iconKey: "feather",
-    imageSrc: "/images/clean-pillow.jpg",
-    imageAlt: "Bantal putih di atas tempat tidur",
+    imageSrc: "/images/deep%20clean%20bantal.png",
+    imageAlt: "Teknisi HappyClean membersihkan bantal dengan alat ekstraksi",
   },
   {
     title: "Cuci Jok Mobil",
     description:
       "Pembersihan jok mobil yang rapi untuk pengalaman berkendara lebih nyaman.",
     iconKey: "car",
-    imageSrc: "/images/clean-car-seat.jpg",
-    imageAlt: "Jok kulit pada interior mobil",
+    imageSrc: "/images/deep%20clean%20jok%20mobil.png",
+    imageAlt: "Teknisi HappyClean membersihkan jok mobil dengan alat ekstraksi",
   },
   {
     title: "Cuci Karpet",
     description:
-      "Karpet bersih dari noda, debu, dan alergen untuk interior rumah yang lebih sehat.",
+      "Pembersihan karpet untuk membantu mengangkat debu dan noda.",
     iconKey: "layers",
     imageSrc: "/images/deep%20clean%20karpet.png",
     imageAlt: "Karpet dibersihkan menggunakan alat ekstraksi",
@@ -161,7 +162,7 @@ export const serviceItems: ServiceItem[] = [
   {
     title: "Cuci Gorden",
     description:
-      "Gorden yang kembali lembut, wangi, dan bebas debu untuk tampilan rumah yang segar.",
+      "Perawatan gorden untuk membantu mengangkat debu dan kotoran.",
     iconKey: "frame",
     imageSrc: "/images/deep%20clean%20gorden.png",
     imageAlt: "Gorden dibersihkan menggunakan alat ekstraksi",
@@ -169,10 +170,10 @@ export const serviceItems: ServiceItem[] = [
   {
     title: "Cuci Baby Care",
     description:
-      "Perawatan aman untuk perlengkapan bayi yang menjaga kelembutan serta kebersihan.",
+      "Pembersihan perlengkapan bayi sesuai jenis bahan dan kebutuhan.",
     iconKey: "baby",
-    imageSrc: "/images/baby-bassinet.jpg",
-    imageAlt: "Keranjang bayi dengan kanopi dan mainan gantung",
+    imageSrc: "/images/deep%20clean%20baby%20care.png",
+    imageAlt: "Teknisi HappyClean membersihkan stroller bayi dengan vacuum",
   },
 ];
 
@@ -219,8 +220,7 @@ export const beforeAfterSlides: BeforeAfterSlide[] = [
     title: "Kasur Before & After",
     before: "/before-after/kasur-before.jpeg",
     after: "/before-after/kasur-after.jpeg",
-    caption:
-      "Kasur bebas noda dan debu untuk tidur yang lebih nyaman dan sehat.",
+    caption: "Dokumentasi kondisi kasur sebelum dan sesudah pembersihan.",
   },
   {
     title: "Sofa Before & After",
@@ -228,23 +228,47 @@ export const beforeAfterSlides: BeforeAfterSlide[] = [
     after: "/before-after/sofa-after1.jpeg",
     caption: "Sofa kembali cerah dan harum setelah perawatan mendalam.",
   },
+  {
+    title: "Kasur Before & After",
+    before: "/before-after/kasur-before1.jpeg",
+    after: "/before-after/kasur-after1.jpeg",
+    caption: "Kasur dibersihkan dari noda agar kembali nyaman digunakan.",
+  },
+  {
+    title: "Sofa Before & After",
+    before: "/before-after/sofa-before2.jpeg",
+    after: "/before-after/sofa-after2.jpeg",
+    caption: "Sofa dibersihkan menyeluruh untuk tampilan yang lebih segar.",
+  },
+  {
+    title: "Sofa Before & After",
+    before: "/before-after/sofa-before3.jpeg",
+    after: "/before-after/sofa-after3.jpeg",
+    caption: "Perubahan kondisi sofa sebelum dan sesudah proses pembersihan.",
+  },
+  {
+    title: "Jok Mobil Before & After",
+    before: "/before-after/jok-mobil%20before.jpeg",
+    after: "/before-after/jok-mobil%20after.jpeg",
+    caption: "Jok mobil dibersihkan agar interior kembali rapi dan nyaman.",
+  },
 ];
 
 export const faqItems: FaqItem[] = [
   {
     question: "Berapa lama pengerjaan?",
     answer:
-      "Biasanya 1–2 jam, tergantung juga seberapa banyak item yang dikerjakan.",
+      "Durasi menyesuaikan jumlah item, kondisi, dan jenis layanan. Tim dapat memberikan estimasi setelah kebutuhan dikonsultasikan.",
   },
   {
     question: "Berapa lama kering?",
     answer:
-      "Proses pengeringan biasanya 2–4 jam dengan bantuan kipas angin atau AC.",
+      "Waktu pengeringan bergantung pada material, kondisi ruang, dan sirkulasi udara. Tim dapat memberikan estimasi sesuai layanan.",
   },
   {
     question: "Apakah aman untuk anak?",
     answer:
-      "Tentu. Kami menggunakan produk yang aman untuk keluarga dan tetap memperhatikan area yang digunakan anak.",
+      "Sampaikan jika pengerjaan berada di area bayi atau anak agar jenis bahan dan kebutuhan khusus dapat dibahas sebelum layanan.",
   },
   {
     question: "Apakah melayani panggilan ke rumah, kantor, atau apartemen?",
@@ -260,15 +284,15 @@ export const faqItems: FaqItem[] = [
 
 export const trustItems: TrustItem[] = [
   {
-    label: "700+ Sofa & Kasur Telah Kami Bersihkan",
+    label: "Perawatan Sofa & Kasur",
     description:
-      "Pengalaman tanggap dengan hasil bersih profesional setiap hari.",
+      "Pembersihan untuk kebutuhan interior rumah maupun properti usaha.",
     iconKey: "sparkles",
   },
   {
-    label: "Teknisi Profesional",
+    label: "Tim Layanan",
     description:
-      "Tim terlatih dengan mengutamakan kepuasan customer serta pelayanan yang berkualitas.",
+      "Tim membantu menangani kebutuhan pembersihan sesuai jenis properti dan layanan.",
     iconKey: "shield",
   },
   {
@@ -286,9 +310,9 @@ export const trustItems: TrustItem[] = [
 
 export const reasonItems: ReasonItem[] = [
   {
-    title: "Anti Tungau",
+    title: "Pembersihan Kasur",
     description:
-      "Teknologi pembersihan khusus untuk membasmi tungau dan menjaga udara tetap segar.",
+      "Layanan deep cleaning tersedia untuk kasur; detail pengerjaan dapat dikonsultasikan.",
     iconKey: "bug",
   },
   {
@@ -298,8 +322,9 @@ export const reasonItems: ReasonItem[] = [
     iconKey: "droplet",
   },
   {
-    title: "Aman Untuk Anak",
-    description: "Bahan ramah keluarga yang aman untuk bayi dan anak-anak.",
+    title: "Perhatian pada Area Keluarga",
+    description:
+      "Produk dan metode pembersihan disesuaikan dengan permukaan serta area penggunaan.",
     iconKey: "shield",
   },
   {
@@ -308,20 +333,28 @@ export const reasonItems: ReasonItem[] = [
     iconKey: "home",
   },
   {
-    title: "Teknisi Profesional",
-    description: "Tim terlatih dengan pengalaman dan standar servis tinggi.",
+    title: "Konsultasi Kebutuhan",
+    description:
+      "Diskusikan jenis properti, cakupan pengerjaan, dan layanan yang dibutuhkan.",
     iconKey: "users",
   },
   {
-    title: "Harga Murah",
+    title: "Penawaran Sesuai Kebutuhan",
     description:
-      "Pilihan paket terjangkau tanpa mengorbankan kualitas dan hasil.",
+      "Diskusikan cakupan layanan untuk mendapatkan estimasi melalui WhatsApp.",
     iconKey: "tag",
   },
   {
     title: "Bergaransi",
-    description: "Layanan dengan jaminan kepuasan untuk hasil yang konsisten.",
+    description:
+      "Hubungi tim untuk mengetahui ketentuan garansi sesuai jenis layanan.",
     iconKey: "award",
+  },
+  {
+    title: "Alat & Chemical Premium",
+    description:
+      "Menggunakan peralatan profesional dan chemical berkualitas untuk hasil bersih optimal.",
+    iconKey: "sparkles",
   },
 ];
 

@@ -1,7 +1,6 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Star } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
 
@@ -44,9 +43,9 @@ export function HeroSection() {
                 HappyClean datang, ruang Anda kembali nyaman.
               </h1>
               <p className="max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">
-                Profesional untuk rumah, kantor, dan apartemen—siap membersihkan
-                sofa, kasur, karpet, dan area interior dengan teknologi deep
-                cleaning yang aman, rapi, dan cepat.
+                Melayani rumah, kantor, dan apartemen—termasuk sofa, kasur,
+                karpet, dan area interior dengan layanan deep cleaning yang
+                disesuaikan dengan kebutuhan.
               </p>
             </div>
 
@@ -74,24 +73,19 @@ export function HeroSection() {
             <div className="grid gap-4 sm:grid-cols-2">
               <div className="rounded-[2rem] border border-slate-200 bg-white/90 p-5 shadow-sm shadow-slate-900/5">
                 <p className="text-xs uppercase tracking-[0.28em] text-slate-500">
-                  Trusted by
+                  Untuk bisnis
                 </p>
                 <p className="mt-3 text-xl font-semibold text-slate-950">
-                  4.9/5 Rating
+                  Kantor, kafe & properti
                 </p>
-                <div className="mt-3 flex items-center gap-1 text-amber-500">
-                  {[...Array(5)].map((_, index) => (
-                    <Star key={index} className="h-4 w-4" />
-                  ))}
-                </div>
                 <p className="mt-2 text-sm text-slate-600">
-                  10.000+ pelanggan puas di area Jabodetabek
+                  Perawatan untuk kebutuhan rumah maupun properti usaha.
                 </p>
               </div>
 
               <div className="rounded-[2rem] border border-slate-200 bg-white/90 p-5 shadow-sm shadow-slate-900/5">
                 <p className="text-xs uppercase tracking-[0.28em] text-slate-500">
-                  Trust Badge
+                  Pola layanan
                 </p>
                 <div className="mt-3 flex items-center gap-3">
                   <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-blue-100 text-blue-700">
@@ -99,10 +93,10 @@ export function HeroSection() {
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-slate-950">
-                      Teknisi Bersertifikat
+                      Sekali atau rutin
                     </p>
                     <p className="text-sm text-slate-600">
-                      Proses deep cleaning terstandar
+                      Diskusikan kebutuhan dan jadwal melalui WhatsApp.
                     </p>
                   </div>
                 </div>
@@ -129,7 +123,7 @@ export function HeroSection() {
                     </p>
                   </div>
                   <div className="rounded-2xl bg-blue-600 px-3 py-2 text-xs font-semibold text-white">
-                    24 jam respon
+                    Home Service
                   </div>
                 </div>
 
@@ -182,9 +176,10 @@ export function HeroSection() {
                 <div className="mt-6 flex flex-wrap gap-3">
                   {[
                     "Deep Clean",
-                    "Anti Tungau",
-                    "Proteksi Alergen",
-                    "Higienis",
+                    "Deep Cleaning",
+                    "Rumah & Bisnis",
+                    "Bergaransi",
+                    "Home Service",
                   ].map((badge) => (
                     <span
                       key={badge}

@@ -12,8 +12,7 @@ export function TrustBadgeSection() {
             Kenapa pelanggan memilih HappyClean
           </h2>
           <p className="mt-4 text-base leading-8 text-slate-600 sm:text-lg">
-            Layanan premium dengan tim handal, layanan rumah, dan jangkauan
-            Bogor serta Depok.
+            Layanan untuk rumah dan properti usaha di area Jabodetabek.
           </p>
         </div>
 

@@ -4,6 +4,7 @@ import { Instagram, MapPin, MessageCircle, Youtube } from "lucide-react";
 
 import {
   BeforeAfterSection,
+  BusinessSection,
   ContactSection,
   FaqSection,
   FinalCtaSection,
@@ -61,6 +62,7 @@ export default function Home() {
       />
       <Navbar />
       <HeroSection />
+      <BusinessSection />
       <WhyHappyCleanSection />
       <ServiceSection />
       <BeforeAfterSection />
@@ -77,8 +79,8 @@ export default function Home() {
               Empat langkah mudah, semua lewat chat.
             </h2>
             <p className="mt-4 text-slate-600 sm:text-lg">
-              Proses booking yang sederhana agar Anda cepat dapat jadwal dan
-              hasil yang tepat.
+              Proses booking yang sederhana untuk mendiskusikan jadwal dan
+              menentukan layanan yang sesuai.
             </p>
           </div>
 

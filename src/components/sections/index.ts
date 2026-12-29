@@ -1,4 +1,5 @@
 export * from "./hero";
+export * from "./business-section";
 export * from "./feature-grid";
 export * from "./trust-badge";
 export * from "./why-happyclean";
