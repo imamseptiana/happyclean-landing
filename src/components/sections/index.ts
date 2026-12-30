@@ -1,5 +1,6 @@
 export * from "./hero";
 export * from "./business-section";
+export * from "./client-experience-section";
 export * from "./about-section";
 export * from "./feature-grid";
 export * from "./trust-badge";

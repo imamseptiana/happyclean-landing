@@ -5,6 +5,7 @@ import { Instagram, MapPin, MessageCircle, Youtube } from "lucide-react";
 import {
   BeforeAfterSection,
   BusinessSection,
+  ClientExperienceSection,
   AboutSection,
   ContactSection,
   FaqSection,
@@ -64,6 +65,7 @@ export default function Home() {
       <Navbar />
       <HeroSection />
       <BusinessSection />
+      <ClientExperienceSection />
       <WhyHappyCleanSection />
       <ServiceSection />
       <BeforeAfterSection />
@@ -140,7 +142,7 @@ export default function Home() {
         <div className="container mx-auto flex flex-col gap-6 px-6 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-8">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-600">
-              HappyClean
+              © 2026 HappyClean
             </p>
             <p className="mt-2 text-sm text-slate-600">
               Jasa kebersihan rumah, kantor, apartemen, dan soft furniture di
